@@ -20,7 +20,7 @@ DNI: basic dni criteria, minors in the tfc fandom, tcoaal, wss, vivziepop fans/s
 <p align="center">
 main/fav fandoms atm: identity v, final fantasy, squid game, atla(show,movie,comics), avatar seven havens, ensemble stars, weak hero class, alice in borderland, dead end job, danganronpa, my hero academia, hoyoverse, cookie run, merlin bbc, gachiakuta, witch hat atelier, riordanverse, ninjago, blue lock, tokyo debunker, persona, obey me, r1999, bakuman, id invaded, startou, chainsaw man, the summer hikaru died, sk8 the infinity, sasaki to miyano, paradox live, hypnosis mic, twisted wonderland, dr stone, link click, kingdom hearts, dont starve, bungou stray dogs, studio investigrave, crowned in a hundred days, soul eater, mf ghost, haikyuu, voltron, ETC!!
 <p align="center">
-be kind to yourself and others!
+gta 6 album solos #listendat
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31dijzczo5lfhxmq6mr3nalipx6e&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31dijzczo5lfhxmq6mr3nalipx6e&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false&mode=dark">

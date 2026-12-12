@@ -4,7 +4,7 @@
 <b><p align="center">
 yo yo (⁠ ⁠´⁠◡⁠‿⁠ゝ⁠◡⁠`⁠)
 <p align="center">
-usually offtab! . most of my ponies r kins, but not all of them!
+usually offtab! . majority of my ponies r kins but not all
 <p align="center">
 c+h is always okay and encouraged, i promise i dont bite. i love making friends, so please int!!!!
 <p align="center">

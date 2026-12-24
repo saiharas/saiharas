@@ -1,4 +1,4 @@
-<b><p align="center"><img width="500" height="300" alt="9d9b8799437d49107afcefeea2e469e2 (1)" src="https://github.com/user-attachments/assets/153be498-dbf6-43ea-9ceb-8ee336b82969" />
+<b><p align="center"><img width="500" height="300" alt="9d9b8799437d49107afcefeea2e469e2 (1)" src="https://github.com/user-attachments/assets/8a6f2b80-0323-4321-bc09-85a1805f50dc" />
 
 
 <b><p align="center">

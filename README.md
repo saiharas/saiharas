@@ -33,7 +33,7 @@ gta 6 album solos #listendat
 <p align="center">
    carrd ---> https://saihaaras.carrd.co
   ata(SIGN!) ---> https://saiharas.atabook.org
-strawpage ---> wip/remaking sry
+strawpage ---> https://cutenorton.straw.page
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ec3d540a-cf0e-4039-9f44-ea477d295e1e" width="30%" />
